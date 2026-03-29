@@ -1,0 +1,53 @@
+*{
+    box-sizing:border-box
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    background-color: rgb(56, 83, 159);
+}
+input:focus {
+  outline: none;
+  border-color: lightblue;
+}
+input{
+    height:30px;
+    width:350px;
+}
+.container{
+    background-color: antiquewhite;
+    height:400px;
+    width:400px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#valid-form{
+    display:flex;
+    flex-direction: column;
+    gap:6px;
+}
+.input-name{
+    border-color: rgb(17, 73, 17);
+    border-width: 2px;
+}
+.error-message{
+    font-size: 10px;
+    color:red;
+   
+}
+.input-field{
+    border-color: red;
+    border-width: 2px;
+}
+.btn{
+    width:70px;
+    background-color: rgb(93, 93, 213);
+    color: white;
+    border:none;
+    border-radius: 4px;
+    padding:6px;
+}
